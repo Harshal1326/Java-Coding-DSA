@@ -1,0 +1,112 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ArraySumPair",
+            "request": "launch",
+            "mainClass": "ArraySumPair",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearch",
+            "request": "launch",
+            "mainClass": "BinarySearch",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "BubbleSort",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "Duplicate",
+            "request": "launch",
+            "mainClass": "Duplicate",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "DuthNationFlag",
+            "request": "launch",
+            "mainClass": "DuthNationFlag",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch",
+            "request": "launch",
+            "mainClass": "LinearSearch",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "Maximum",
+            "request": "launch",
+            "mainClass": "Maximum",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "MergedArray",
+            "request": "launch",
+            "mainClass": "MergedArray",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "Minimum",
+            "request": "launch",
+            "mainClass": "Minimum",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "MissingNumberInARange",
+            "request": "launch",
+            "mainClass": "MissingNumberInARange",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "RealocateArraytoEnd",
+            "request": "launch",
+            "mainClass": "RealocateArraytoEnd",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "RearrangeElements",
+            "request": "launch",
+            "mainClass": "RearrangeElements",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "Reverse",
+            "request": "launch",
+            "mainClass": "Reverse",
+            "projectName": "Arrays_bf512958"
+        },
+        {
+            "type": "java",
+            "name": "Rotatearray",
+            "request": "launch",
+            "mainClass": "Rotatearray",
+            "projectName": "Arrays_bf512958"
+        }
+    ]
+}

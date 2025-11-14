@@ -1,0 +1,19 @@
+// Q1) https://prepinsta.com/deloitte/coding-questions-and-answers/
+
+import java.util.Scanner;
+
+public class MomentumLinkedList {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int s = 0;
+        
+        for(int i = 0; i < n; i++){
+            int m = sc.nextInt();
+            int v = sc.nextInt();
+            s += (m * v);
+        }
+        System.out.println(s);
+        sc.close();
+    }
+}
